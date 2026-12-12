@@ -21,7 +21,7 @@ I build practical, in-house deep-learning tools for nuclear medicine imaging, ai
 | Repo | What it does |
 |---|---|
 | [aitools](https://github.com/duchij/aitools) | AI notebooks and scripts for nuclear medicine imaging |
-| [dicom](https://github.com/duchij/dicom) | Lightweight web DICOM client for the Orthanc server |
+
 
 ## 🧰 Stack
 
