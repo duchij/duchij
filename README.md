@@ -46,4 +46,4 @@ Currently learning: Kotlin
 
 ## 📫 Contact
 
-[ORCID](https://orcid.org/0009-0008-6648-1923) · [Web of Science](https://www.webofscience.com/wos/author/record/QWD-1297-2026) · [LinkedIn](https://www.linkedin.com/in/boris-duchaj-80632926)
+[ORCID](https://orcid.org/0009-0008-6648-1923) · [Web of Science](https://www.webofscience.com/wos/author/record/QWD-1297-2026) · [LinkedIn](https://www.linkedin.com/in/boris-duchaj-nm)
